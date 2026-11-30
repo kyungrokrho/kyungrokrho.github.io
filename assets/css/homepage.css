@@ -425,3 +425,20 @@ h3.papertitle {
   line-height: 1;
   cursor: pointer;
 }
+
+/* News list under the bio. */
+.news {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news li {
+  margin: 4px 0;
+}
+
+.news-date {
+  display: inline-block;
+  min-width: 80px;
+  color: #6c757d;
+}
