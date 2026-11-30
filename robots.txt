@@ -1,4 +1,2 @@
 User-agent: *
-Disallow:
-
-Sitemap: https://kyungrokrho.github.io/sitemap.xml
+Disallow: /cv.html
