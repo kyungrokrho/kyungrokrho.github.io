@@ -45,78 +45,71 @@
             <h3 class="papertitle">CarryMimic</h3>
             <div class="paper-venue"><em>Under review</em></div>
             <p class="paper-desc">
-              A force-closure reward that teaches humanoids to hold carried objects securely, not just move them along a reference trajectory.
-              Without any contact annotation, it raises carrying success on OMOMO from 39.8% to 58.1% and nearly doubles success on unseen shapes.
-              Policies transfer zero-shot to a Unitree G1 with 81.3% real-world success.
+              We propose a force-closure reward that teaches humanoids to hold carried objects securely, not just move them along a reference trajectory.
+              It raises carrying success on OMOMO from 39.8% to 58.1% and transfers zero-shot to a Unitree G1 with 81.3% success.
+              I led the project end to end, from method design to hardware experiments.
             </p>
           </div>
         </article>
 
         <article class="paper">
           <div class="paper-media">
-            <div class="one one-short media-placeholder">Add a full-body photo of Huphy or a short hardware motion test.</div>
+            <div class="one one-short media-placeholder">Add a GIF or PNG of the humanoid on a bicycle.</div>
           </div>
           <div class="paper-info">
-            <h3 class="papertitle">Huphy</h3>
-            <div class="paper-venue"><em>Ongoing · Software team lead</em></div>
+            <h3 class="papertitle">BicycleMan</h3>
+            <div class="paper-venue"><em>Under review</em></div>
             <p class="paper-desc">
-              Our lab is building a humanoid robot in-house. I lead the software team and train its control policies.
+              We study how humanoid robots can learn to ride a bicycle.
+              I helped design the training method and supported the experiments.
+            </p>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-media">
+            <div class="one one-short media-placeholder">Add a PNG of a motion-capture sequence alongside its English caption.</div>
+          </div>
+          <div class="paper-info">
+            <h3 class="papertitle">Pangyo Motion Capture Dataset</h3>
+            <div class="paper-venue"><em>Dataset release in preparation</em></div>
+            <p class="paper-desc">
+              We turn raw motion-capture recordings from the Pangyo Metaverse Hub into a text-to-motion dataset retargeted for humanoid learning.
+              I processed the motion data, generated English captions with an LLM, and trained and evaluated text-to-motion models on the dataset.
             </p>
           </div>
         </article>
       </div>
 
-      <section aria-labelledby="other-research">
+      <section aria-labelledby="projects">
         <div class="section-header">
-          <h2 id="other-research">Other Research</h2>
+          <h2 id="projects">Projects</h2>
         </div>
         <div class="papers">
           <article class="paper">
             <div class="paper-media">
-              <div class="one one-short media-placeholder">Add a GIF of the robot arm following a command or a PNG from the demo.</div>
+              <div class="one one-short media-placeholder">Add a full-body photo of Huphy or a short hardware motion test.</div>
             </div>
             <div class="paper-info">
-              <h3 class="papertitle">LIMBO</h3>
-              <p class="paper-desc">I developed a vision-language manipulation component for robotic and humanoid arms.</p>
+              <h3 class="papertitle">Huphy</h3>
+              <div class="paper-venue"><em>Ongoing · Software team lead</em></div>
+              <p class="paper-desc">
+                Our lab is building a humanoid robot in-house, which can now stand and walk.
+                I lead the software team, building the simulation environment and training the control policies.
+              </p>
             </div>
           </article>
 
-          <article class="paper">
-            <div class="paper-media">
-              <div class="one one-short media-placeholder">Add a GIF or PNG of the humanoid on a bicycle.</div>
-            </div>
-            <div class="paper-info">
-              <h3 class="papertitle">BicycleMan</h3>
-              <div class="paper-venue"><em>Under review</em></div>
-              <p class="paper-desc">We study how humanoid robots can learn to ride a bicycle.</p>
-            </div>
-          </article>
-
-          <article class="paper">
-            <div class="paper-media">
-              <div class="one one-short media-placeholder">Add a PNG of a motion-capture sequence alongside its English caption.</div>
-            </div>
-            <div class="paper-info">
-              <h3 class="papertitle">Pangyo Motion Capture Dataset</h3>
-              <div class="paper-venue"><em>Co-first author · Dataset release in preparation</em></div>
-              <p class="paper-desc">I handled motion data conversion, preprocessing, and English captioning for a text-to-motion dataset.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section aria-labelledby="demos">
-        <div class="section-header">
-          <h2 id="demos">Robot Demos</h2>
-        </div>
-        <div class="papers">
           <article class="paper">
             <div class="paper-media">
               <div class="one one-short media-placeholder">Add the video of Unitree G1 executing a VideoMimic motion on hardware.</div>
             </div>
             <div class="paper-info">
               <h3 class="papertitle">Outdoor Locomotion</h3>
-              <p class="paper-desc">I deployed VideoMimic on a Unitree G1 for outdoor locomotion.</p>
+              <p class="paper-desc">
+                We deployed a pretrained VideoMimic policy on a Unitree G1 for outdoor walking.
+                As my first humanoid deployment, I validated the policy in sim-to-sim and wrote the deployment code.
+              </p>
             </div>
           </article>
 
@@ -126,7 +119,37 @@
             </div>
             <div class="paper-info">
               <h3 class="papertitle">Popcorn-serving robot</h3>
-              <p class="paper-desc">I demonstrated a robot scooping and serving popcorn using TWIST2 with my team.</p>
+              <p class="paper-desc">
+                We built a robot that scoops and serves popcorn using TWIST2.
+                I worked across the whole pipeline, from sourcing and assembling parts to testing policies in simulation and rehearsing the demo.
+              </p>
+            </div>
+          </article>
+
+          <article class="paper">
+            <div class="paper-media">
+              <div class="one one-short media-placeholder">Add a GIF of the robot arm following a command or a PNG from the demo.</div>
+            </div>
+            <div class="paper-info">
+              <h3 class="papertitle">LIMBO</h3>
+              <p class="paper-desc">
+                We built a system that lets robotic and humanoid arms carry out language commands.
+                I developed the vision-language manipulation component, while teammates handled locomotion.
+              </p>
+            </div>
+          </article>
+
+          <article class="paper">
+            <div class="paper-media">
+              <div class="one one-short media-placeholder">Add a GIF of the quadruped with the arm picking up and moving an object.</div>
+            </div>
+            <div class="paper-info">
+              <h3 class="papertitle">Language-guided Mobile Manipulation</h3>
+              <div class="paper-venue"><em>CRAIP course project · Fall 2024</em></div>
+              <p class="paper-desc">
+                We mounted a custom robot arm on a Unitree Go1 so it could pick up and move objects from language commands.
+                I built the robot arm and developed its control.
+              </p>
             </div>
           </article>
         </div>
@@ -144,19 +167,8 @@
             <div class="paper-info">
               <h3 class="papertitle">How to Make a Robot with Artificial Intelligence</h3>
               <div class="paper-venue"><em>Lead TA · Fall 2025</em></div>
-              <p class="paper-desc">I built most of the ROS 2 and Gazebo framework for CRAIP, the final project on language-guided navigation with a simulated Unitree Go1.</p>
+              <p class="paper-desc">I built most of the ROS 2 and Gazebo framework for CRAIP, the course's final project on language-guided navigation with a simulated Unitree Go1.</p>
               <a href="https://github.com/kyungrokrho/make_ai_robot">Course project repository</a>
-            </div>
-          </article>
-
-          <article class="paper">
-            <div class="paper-media">
-              <div class="one one-short media-placeholder">Add a GIF of the quadruped with the arm picking up and moving an object.</div>
-            </div>
-            <div class="paper-info">
-              <h3 class="papertitle">How to Make a Robot with Artificial Intelligence</h3>
-              <div class="paper-venue"><em>Student · Fall 2024</em></div>
-              <p class="paper-desc">Our team built a system in which a quadruped with a mounted robot arm follows language commands to pick up and move objects.</p>
             </div>
           </article>
         </div>
