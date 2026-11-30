@@ -7,7 +7,7 @@
     <meta name="author" content="Kyung Rok Rho">
     <meta name="description" content="Kyung Rok Rho, M.S. student at Seoul National University working on humanoid whole-body control.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" type="text/css" href="assets/css/homepage.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/homepage.css?v=2026-11-30">
   </head>
 
   <body>
@@ -20,7 +20,13 @@
             at Seoul National University.
             I received my bachelor’s degree in Aerospace Engineering from SNU.
           </p>
+          <p>
+            I work on whole-body control for humanoid robots.
+            My research explores how diverse human motions can be leveraged to train humanoid robots.
+          </p>
           <p class="bio-links">
+            <a href="mailto:gogi05@snu.ac.kr">Email</a> &nbsp;/&nbsp;
+            <a href="cv.html">CV</a> &nbsp;/&nbsp;
             <a href="https://github.com/kyungrokrho">GitHub</a> &nbsp;/&nbsp;
             <a href="https://www.linkedin.com/in/kyungrokrho/">LinkedIn</a>
           </p>
@@ -30,9 +36,15 @@
         </div>
       </header>
 
+      <section class="section-header" aria-labelledby="news">
+        <h2 id="news">News</h2>
+        <ul class="news">
+          <li><span class="news-date">Nov 2026</span> Started a blog!</li>
+        </ul>
+      </section>
+
       <section class="section-header" aria-labelledby="research">
         <h2 id="research">Research</h2>
-        <p>I work on whole-body control for humanoid robots. My research explores how diverse human motions can be leveraged to train humanoid robots.</p>
         <p class="media-hint">Click a thumbnail to watch the full video.</p>
       </section>
 
@@ -197,6 +209,7 @@
               <h3 class="papertitle">How to Make a Robot with Artificial Intelligence</h3>
               <div class="paper-venue"><em>TA · Fall 2026</em></div>
               <p class="paper-desc">I taught students how to train control policies for humanoid robots.</p>
+              <a href="https://github.com/goodhsm2000/HAIC-Humanoid-AI-Challenge">Course project repository</a>
             </div>
           </article>
 
@@ -215,6 +228,7 @@
       </section>
 
       <footer class="section-header site-footer">
+        Last updated: <span id="last-updated">November 2026</span>.
         Layout adapted from <a href="https://jonbarron.info/">Jon Barron</a>.
       </footer>
     </main>
@@ -226,6 +240,15 @@
     </div>
 
     <script>
+      // GitHub Pages sends the deploy time as Last-Modified, so the footer date follows each push.
+      (function () {
+        var d = new Date(document.lastModified);
+        if (!isNaN(d)) {
+          document.getElementById("last-updated").textContent =
+            d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+        }
+      })();
+
       (function () {
         var box = document.getElementById("video-lightbox");
         var frame = box.querySelector(".video-lightbox-frame");
