@@ -36,13 +36,13 @@
       </section>
 
       <div class="papers">
-        <!-- Replace a media-placeholder with a thumbnail or video inside the paper-media block. -->
+        <!-- Thumbnail clips live in assets/video (640x480, 30 fps, H.264, no audio). -->
         <article class="paper">
           <div class="paper-media">
-            <div class="one one-short media-placeholder">Add a G1 clip of overhead box carrying or rapid pick, turn, and place.</div>
+            <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/carrymimic.jpg"><source src="assets/video/carrymimic.mp4" type="video/mp4"></video></div>
           </div>
           <div class="paper-info">
-            <h3 class="papertitle">CarryMimic</h3>
+            <h3 class="papertitle">CarryMimic: Stable Whole-Body Humanoid Object Carrying via Force-Closure Reward</h3>
             <div class="paper-venue"><em>Under review</em></div>
             <p class="paper-desc">
               We propose a force-closure reward that teaches humanoids to hold carried objects securely, not just move them along a reference trajectory.
@@ -54,10 +54,10 @@
 
         <article class="paper">
           <div class="paper-media">
-            <div class="one one-short media-placeholder">Add a GIF or PNG of the humanoid on a bicycle.</div>
+            <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/bicycleman.jpg"><source src="assets/video/bicycleman.mp4" type="video/mp4"></video></div>
           </div>
           <div class="paper-info">
-            <h3 class="papertitle">BicycleMan</h3>
+            <h3 class="papertitle">BicycleMan: Learning Whole-Body Humanoid Bicycle Riding</h3>
             <div class="paper-venue"><em>Under review</em></div>
             <p class="paper-desc">
               We study how humanoid robots can learn to ride a bicycle.
@@ -68,15 +68,16 @@
 
         <article class="paper">
           <div class="paper-media">
-            <div class="one one-short media-placeholder">Add a PNG of a motion-capture sequence alongside its English caption.</div>
+            <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/motif.jpg"><source src="assets/video/motif.mp4" type="video/mp4"></video></div>
           </div>
           <div class="paper-info">
-            <h3 class="papertitle">Pangyo Motion Capture Dataset</h3>
+            <h3 class="papertitle">MOTIF: A Language-Annotated Motion Capture Dataset of Expressive Whole-Body Motion with Fingers</h3>
             <div class="paper-venue"><em>Dataset release in preparation</em></div>
             <p class="paper-desc">
               We turn raw motion-capture recordings from the Pangyo Metaverse Hub into a text-to-motion dataset retargeted for humanoid learning.
               I processed the motion data, generated English captions with an LLM, and trained and evaluated text-to-motion models on the dataset.
             </p>
+            <a href="https://motifdataset.github.io/">Project page</a>
           </div>
         </article>
       </div>
@@ -88,10 +89,10 @@
         <div class="papers">
           <article class="paper">
             <div class="paper-media">
-              <div class="one one-short media-placeholder">Add a full-body photo of Huphy or a short hardware motion test.</div>
+              <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/huphy.jpg"><source src="assets/video/huphy.mp4" type="video/mp4"></video></div>
             </div>
             <div class="paper-info">
-              <h3 class="papertitle">Huphy</h3>
+              <h3 class="papertitle">Huphy: Building a Humanoid Robot In-House</h3>
               <div class="paper-venue"><em>Ongoing · Software team lead</em></div>
               <p class="paper-desc">
                 Our lab is building a humanoid robot in-house, which can now stand and walk.
@@ -102,7 +103,7 @@
 
           <article class="paper">
             <div class="paper-media">
-              <div class="one one-short media-placeholder">Add the video of Unitree G1 executing a VideoMimic motion on hardware.</div>
+              <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/outdoor_locomotion.jpg"><source src="assets/video/outdoor_locomotion.mp4" type="video/mp4"></video></div>
             </div>
             <div class="paper-info">
               <h3 class="papertitle">Outdoor Locomotion</h3>
@@ -115,10 +116,10 @@
 
           <article class="paper">
             <div class="paper-media">
-              <div class="one one-short media-placeholder">Add the video of the robot scooping and serving popcorn.</div>
+              <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/popcorn_serving.jpg"><source src="assets/video/popcorn_serving.mp4" type="video/mp4"></video></div>
             </div>
             <div class="paper-info">
-              <h3 class="papertitle">Popcorn-serving robot</h3>
+              <h3 class="papertitle">Humanoid Popcorn-serving</h3>
               <p class="paper-desc">
                 We built a robot that scoops and serves popcorn using TWIST2.
                 I worked across the whole pipeline, from sourcing and assembling parts to testing policies in simulation and rehearsing the demo.
@@ -128,7 +129,7 @@
 
           <article class="paper">
             <div class="paper-media">
-              <div class="one one-short media-placeholder">Add a GIF of the robot arm following a command or a PNG from the demo.</div>
+              <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/limbo.jpg"><source src="assets/video/limbo.mp4" type="video/mp4"></video></div>
             </div>
             <div class="paper-info">
               <h3 class="papertitle">LIMBO</h3>
@@ -141,7 +142,33 @@
 
           <article class="paper">
             <div class="paper-media">
-              <div class="one one-short media-placeholder">Add a GIF of the quadruped with the arm picking up and moving an object.</div>
+              <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/language_navigation_nlos.jpg"><source src="assets/video/language_navigation_nlos.mp4" type="video/mp4"></video></div>
+            </div>
+            <div class="paper-info">
+              <h3 class="papertitle">Language Navigation with NLoS Detection</h3>
+              <p class="paper-desc">
+                We built a mobile robot that navigates from language commands and stops automatically when it detects a person in a non-line-of-sight region, resuming when the operator tells it to keep going.
+                I built the mapping, localization, and language-navigation stack, integrated it with ROS 2, and developed a scene-graph memory.
+              </p>
+            </div>
+          </article>
+
+          <article class="paper">
+            <div class="paper-media">
+              <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/humanoid_navigation.jpg"><source src="assets/video/humanoid_navigation.mp4" type="video/mp4"></video></div>
+            </div>
+            <div class="paper-info">
+              <h3 class="papertitle">Humanoid Navigation with Nav2</h3>
+              <p class="paper-desc">
+                We connected a Unitree G1 humanoid to the ROS 2 Nav2 stack so it can plan paths and walk around obstacles in an indoor space.
+                I integrated the humanoid's locomotion with Nav2 and set up its mapping and localization.
+              </p>
+            </div>
+          </article>
+
+          <article class="paper">
+            <div class="paper-media">
+              <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/course_2024_mobile_manipulation.jpg"><source src="assets/video/course_2024_mobile_manipulation.mp4" type="video/mp4"></video></div>
             </div>
             <div class="paper-info">
               <h3 class="papertitle">Language-guided Mobile Manipulation</h3>
@@ -150,6 +177,7 @@
                 We mounted a custom robot arm on a Unitree Go1 so it could pick up and move objects from language commands.
                 I built the robot arm and developed its control.
               </p>
+              <a href="https://github.com/Taekmino/craip">Project repository</a>
             </div>
           </article>
         </div>
@@ -162,7 +190,7 @@
         <div class="papers">
           <article class="paper">
             <div class="paper-media">
-              <div class="one one-short media-placeholder">Add a PNG or GIF of a humanoid policy from the course training session.</div>
+              <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/course_2026_ta.jpg"><source src="assets/video/course_2026_ta.mp4" type="video/mp4"></video></div>
             </div>
             <div class="paper-info">
               <h3 class="papertitle">How to Make a Robot with Artificial Intelligence</h3>
@@ -173,7 +201,7 @@
 
           <article class="paper">
             <div class="paper-media">
-              <div class="one one-short media-placeholder">Add a PNG of the Unitree Go1 in Gazebo or a GIF from the final competition.</div>
+              <div class="one one-short"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/course_2025_lead_ta.jpg"><source src="assets/video/course_2025_lead_ta.mp4" type="video/mp4"></video></div>
             </div>
             <div class="paper-info">
               <h3 class="papertitle">How to Make a Robot with Artificial Intelligence</h3>
